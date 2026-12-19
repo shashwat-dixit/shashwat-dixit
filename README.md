@@ -2,9 +2,9 @@
 <h3 align="center">Full-Stack Engineer</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/github-contribution-grid-snake.svg" />
-  <img alt="Shashwat's GitHub contribution graph" src="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/stats.svg" />
+  <img alt="Shashwat's GitHub stats" src="https://raw.githubusercontent.com/shashwat-dixit/shashwat-dixit/output/stats.svg" />
 </picture>
 
 ---
